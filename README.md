@@ -1,4 +1,6 @@
-# Remove-PhantomApps
+# Remove-PhantomApps (Win 11)
+
+<img src="https://github.com/jparkerweb/remove-phantomapps-win11/blob/main/banner.jpg?raw=true" alt="banner" style="max-width:800px;">
 
 A PowerShell script that finds and removes "phantom" apps from **Settings > Apps > Installed apps** on Windows 11.
 
